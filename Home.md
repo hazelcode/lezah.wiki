@@ -1,6 +1,6 @@
 # ¡Bienvenido a la página wiki oficial de Minecraft 2.0!
 
-*No estamos afiliados a Mojang*
+*No estamos afiliados con Mojang*
 
 En ésta wiki podrás encontrar información de la estructura interna del datapack
 
