@@ -21,3 +21,4 @@ En ésta wiki podrás encontrar información de la estructura interna del datapa
 **No prometemos poder meter absolutamente todo, tampoco prometemos que todos los artículos se actualicen rápido**
 
 [[LANZAMIENTOS]](https://github.com/tacozyt/mc2.0/releases)
+[[PÁGINA DEL PROYECTO]](https://github.com/users/tacozyt/projects/2/views/1)
