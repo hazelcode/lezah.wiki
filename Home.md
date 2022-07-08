@@ -18,6 +18,6 @@ En ésta wiki podrás encontrar información de la estructura interna del datapa
  - Item modifiers
  - Recipes
 
-**No prometemos poder meter absolutamente todo, tampoco prometemos que todos los artículos se actualizen rápido**
+**No prometemos poder meter absolutamente todo, tampoco prometemos que todos los artículos se actualicen rápido**
 
 [[LANZAMIENTOS]](https://github.com/tacozyt/mc2.0/releases)
