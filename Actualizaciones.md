@@ -1,4 +1,6 @@
-# v1.0 "Initial Update"
+# v1.0
+
+"**Initial Update**"
 
 ## AGREGAR
 
