@@ -1,6 +1,4 @@
-# ¡Bienvenido a la página wiki oficial de Minecraft 2.0!
-
-*No estamos afiliados con Mojang*
+# ¡Bienvenido a la página wiki oficial de LezaH Datapack!
 
 En ésta wiki podrás encontrar información de la estructura interna del datapack
 
@@ -20,6 +18,6 @@ En ésta wiki podrás encontrar información de la estructura interna del datapa
 
 **No prometemos poder meter absolutamente todo, tampoco prometemos que todos los artículos se actualicen rápido**
 
-[[LANZAMIENTOS]](https://github.com/tacozyt/mc2.0/releases)
+[[LANZAMIENTOS]](https://github.com/tacozyt/lezah/releases)
 
 [[PÁGINA DEL PROYECTO]](https://github.com/users/tacozyt/projects/2/views/1)
