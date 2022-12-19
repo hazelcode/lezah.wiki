@@ -2,10 +2,28 @@
 
 "**Initial Update**"
 
-## AGREGAR
+# Datos Generales
+**Actualización:** 1.0  
+**Nombre de la actualización**: *Initial Update*  
+**Versiones Oficiales:** 1.0  
+**Versiones Beta**: Beta #1 - Beta #12
+
+## Cambios & Adiciones
 
  - Espada lisa
+ - Pico liso
+ - Hacha lisa
+ - Pala lisa
+ - Azada lisa
  - Katana de esmeralda
  - Katana de diamante
  - Katana de netherite
  - Armadura del guerrero
+ - Vara de trueno
+ - Espada bugeada
+ - Muchísimos logros nuevos
+ - Búnker abandonado
+ - Ahora cualquier tipo de brújula te marca tus coordenadas
+ - Ahora las mascotas generadas aleatoriamente tendrán nombres únicos
+ - Patines de hielo
+ - Ahora el datapack está traducido al Inglés (Estados Unidos) y Español (México)
