@@ -2,7 +2,7 @@
 
 "**Initial Update**"
 
-# Datos Generales
+## Datos Generales
 **Actualización:** 1.0  
 **Nombre de la actualización**: *Initial Update*  
 **Versiones Oficiales:** 1.0  
