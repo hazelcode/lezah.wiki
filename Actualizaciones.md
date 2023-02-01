@@ -5,7 +5,7 @@
 ## Datos Generales
 **Actualización:** 1.0  
 **Nombre de la actualización:** *Initial Update*  
-**Versiones Oficiales:** 1.0  
+**Versiones Oficiales:** 1.0, 1.1  
 **Versiones Beta:** Beta #1 - Beta #13  
 **Fecha de lanzamiento:** Domingo 15 de Enero de 2023 a las 3:49 PM (GMT-6) 
 
@@ -36,8 +36,8 @@
 ## Datos Generales
 **Actualización:** 1.1  
 **Nombre de la actualización:** *Food Update*  
-**Versiones Oficiales:** 1.0  
-**Versiones Beta:** Beta #1 - Beta #13  
+**Versiones Oficiales:** 1.1  
+**Versiones Beta:** Beta #14 - Beta #??  
 **Fecha de lanzamiento (planeada):** Domingo 5 de Marzo de 2023 a las ?:?? AM/PM (GMT-6) 
 
 ## Cambios & Adiciones
