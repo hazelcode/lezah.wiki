@@ -6,7 +6,7 @@
 **Actualización:** 1.0  
 **Nombre de la actualización:** *Initial Update*  
 **Versiones Oficiales:** 1.0  
-**Versiones Beta:** Beta #1 - Beta #12  
+**Versiones Beta:** Beta #1 - Beta #13  
 **Fecha de lanzamiento:** Domingo 15 de Enero de 2023 a las 3:49 PM (GMT-6) 
 
 ## Cambios & Adiciones
